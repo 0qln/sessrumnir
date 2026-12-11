@@ -28,6 +28,7 @@
             version = "0.1.0";
             src = ./ratatoskr;
             cargoLock.lockFile = ./ratatoskr/Cargo.lock;
+            meta.mainProgram = "ratatoskr";
           };
         };
 
