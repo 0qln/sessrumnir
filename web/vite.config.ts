@@ -13,5 +13,12 @@ export default defineConfig({
 
 			adapter: adapter()
 		})
-	]
+	],
+
+	// like nginx on the server: /api/ goes to ratatoskr (its default address)
+	server: {
+		proxy: {
+			'/api': 'http://127.0.0.1:3000'
+		}
+	}
 });
