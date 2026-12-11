@@ -3,8 +3,8 @@
 Sessrúmnir (short: sess), the personal site of `0qln`. Named after Freyja's
 hall: a public room in my home. A fun personal site, not a portfolio.
 
-Looks and design rules are not decided yet and will live in `DESIGN.md`. Until
-it exists, don't make design decisions; ask.
+Looks and design rules live in `DESIGN.md`. Follow it; ask about anything it
+doesn't cover.
 
 ## Layout
 
