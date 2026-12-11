@@ -1,0 +1,18 @@
+# nix
+.direnv
+result
+result-*
+
+# web
+node_modules
+/web/.svelte-kit
+/web/build
+vite.config.*.timestamp-*
+
+# rust
+/ratatoskr/target
+
+# env
+.env
+.env.*
+!.env.example
